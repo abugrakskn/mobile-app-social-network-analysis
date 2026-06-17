@@ -1,0 +1,8 @@
+pandas
+openpyxl
+networkx
+matplotlib
+numpy
+python-louvain
+
+# scipy zorunlu değildir; PageRank için notebook içinde fallback fonksiyonu vardır.

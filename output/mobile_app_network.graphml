@@ -1,0 +1,1526 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="edge" attr.name="edge_type" attr.type="string" />
+  <key id="d2" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Year:2015">
+      <data key="d0">2015</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="App:Messenger">
+      <data key="d0">Messenger</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Communication / Messaging">
+      <data key="d0">Communication / Messaging</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Meta">
+      <data key="d0">Meta</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Event:Messaging and communication adoption">
+      <data key="d0">Messaging and communication adoption</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:WhatsApp">
+      <data key="d0">WhatsApp</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:Facebook">
+      <data key="d0">Facebook</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Social Media">
+      <data key="d0">Social Media</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Event:Social platform adoption">
+      <data key="d0">Social platform adoption</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Instagram">
+      <data key="d0">Instagram</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:UC浏览器-头条抢先看">
+      <data key="d0">UC浏览器-头条抢先看</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Tools / Browser">
+      <data key="d0">Tools / Browser</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Alibaba / UCWeb">
+      <data key="d0">Alibaba / UCWeb</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Event:nan">
+      <data key="d0">nan</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Clean Master for x86 CPU">
+      <data key="d0">Clean Master for x86 CPU</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Tools / Utility">
+      <data key="d0">Tools / Utility</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Cheetah Mobile">
+      <data key="d0">Cheetah Mobile</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Subway Surfers">
+      <data key="d0">Subway Surfers</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Game">
+      <data key="d0">Game</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:SYBO / Kiloo">
+      <data key="d0">SYBO / Kiloo</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Event:Mobile gaming trend">
+      <data key="d0">Mobile gaming trend</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:360手机卫士-手机电话短信防骚扰软件">
+      <data key="d0">360手机卫士-手机电话短信防骚扰软件</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Tools / Security">
+      <data key="d0">Tools / Security</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Qihoo 360">
+      <data key="d0">Qihoo 360</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Skype">
+      <data key="d0">Skype</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Microsoft">
+      <data key="d0">Microsoft</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Snapchat">
+      <data key="d0">Snapchat</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Snap Inc.">
+      <data key="d0">Snap Inc.</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2016">
+      <data key="d0">2016</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="App:Pokémon GO">
+      <data key="d0">Pokémon GO</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Niantic / The Pokemon Company">
+      <data key="d0">Niantic / The Pokemon Company</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Event:AR/location-based gaming breakout">
+      <data key="d0">AR/location-based gaming breakout</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:SHAREit">
+      <data key="d0">SHAREit</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Tools / File Sharing">
+      <data key="d0">Tools / File Sharing</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Smart Media4U">
+      <data key="d0">Smart Media4U</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Piano Tiles 2™ - Piano Game">
+      <data key="d0">Piano Tiles 2™ - Piano Game</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:slither.io">
+      <data key="d0">slither.io</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Lowtech Studios">
+      <data key="d0">Lowtech Studios</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2017">
+      <data key="d0">2017</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="App:YouTube">
+      <data key="d0">YouTube</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Entertainment / Video">
+      <data key="d0">Entertainment / Video</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Google">
+      <data key="d0">Google</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Uber">
+      <data key="d0">Uber</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Travel / Mobility">
+      <data key="d0">Travel / Mobility</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Uber">
+      <data key="d0">Uber</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2018">
+      <data key="d0">2018</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="App:TikTok">
+      <data key="d0">TikTok</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Social Media / Short Video">
+      <data key="d0">Social Media / Short Video</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:ByteDance">
+      <data key="d0">ByteDance</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Event:Short-video rise">
+      <data key="d0">Short-video rise</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Helix Jump">
+      <data key="d0">Helix Jump</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Voodoo">
+      <data key="d0">Voodoo</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:PUBG MOBILE">
+      <data key="d0">PUBG MOBILE</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Tencent / Krafton">
+      <data key="d0">Tencent / Krafton</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2019">
+      <data key="d0">2019</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="App:Likee">
+      <data key="d0">Likee</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:BIGO / JOYY">
+      <data key="d0">BIGO / JOYY</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Garena Free Fire: Booyah Day">
+      <data key="d0">Garena Free Fire: Booyah Day</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Garena / Sea">
+      <data key="d0">Garena / Sea</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2020">
+      <data key="d0">2020</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming">
+      <data key="d0">COVID-19 lockdowns: video meetings, entertainment, social gaming</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Zoom">
+      <data key="d0">Zoom</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Business / Communication">
+      <data key="d0">Business / Communication</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Zoom Video Communications">
+      <data key="d0">Zoom Video Communications</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Among Us">
+      <data key="d0">Among Us</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Innersloth">
+      <data key="d0">Innersloth</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Google Meet">
+      <data key="d0">Google Meet</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:Telegram">
+      <data key="d0">Telegram</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Telegram FZ-LLC">
+      <data key="d0">Telegram FZ-LLC</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2021">
+      <data key="d0">2021</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Event:Post-pandemic remote work and messaging">
+      <data key="d0">Post-pandemic remote work and messaging</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Moj">
+      <data key="d0">Moj</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:ShareChat">
+      <data key="d0">ShareChat</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2022">
+      <data key="d0">2022</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Event:Short-video/content creation and casual gaming">
+      <data key="d0">Short-video/content creation and casual gaming</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:CapCut">
+      <data key="d0">CapCut</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Video Editing / Creator Tools">
+      <data key="d0">Video Editing / Creator Tools</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="App:Spotify">
+      <data key="d0">Spotify</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Entertainment / Music">
+      <data key="d0">Entertainment / Music</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:Spotify AB">
+      <data key="d0">Spotify AB</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Year:2023">
+      <data key="d0">2023</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Event:Short-video competition and e-commerce growth">
+      <data key="d0">Short-video competition and e-commerce growth</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Temu">
+      <data key="d0">Temu</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:Shopping / E-commerce">
+      <data key="d0">Shopping / E-commerce</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:PDD Holdings">
+      <data key="d0">PDD Holdings</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:WhatsApp Business">
+      <data key="d0">WhatsApp Business</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Year:2024">
+      <data key="d0">2024</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Event:AI adoption / new social platforms / low-cost e-commerce">
+      <data key="d0">AI adoption / new social platforms / low-cost e-commerce</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Threads">
+      <data key="d0">Threads</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:ChatGPT">
+      <data key="d0">ChatGPT</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Category:AI / Productivity">
+      <data key="d0">AI / Productivity</data>
+      <data key="d1">Category</data>
+    </node>
+    <node id="Publisher:OpenAI">
+      <data key="d0">OpenAI</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:WhatsApp Buiness">
+      <data key="d0">WhatsApp Buiness</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:Shein">
+      <data key="d0">Shein</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:SHEIN Group">
+      <data key="d0">SHEIN Group</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="Event:Mobile commerce growth">
+      <data key="d0">Mobile commerce growth</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="Year:2025">
+      <data key="d0">2025</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Event:Generative AI mainstream adoption">
+      <data key="d0">Generative AI mainstream adoption</data>
+      <data key="d1">Event</data>
+    </node>
+    <node id="App:Google Gemini">
+      <data key="d0">Google Gemini</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="App:Block Blast">
+      <data key="d0">Block Blast</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Hungry Studio">
+      <data key="d0">Hungry Studio</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Roblox">
+      <data key="d0">Roblox</data>
+      <data key="d1">App</data>
+    </node>
+    <node id="Publisher:Roblox Corporation">
+      <data key="d0">Roblox Corporation</data>
+      <data key="d1">Publisher</data>
+    </node>
+    <node id="App:Free Fire">
+      <data key="d0">Free Fire</data>
+      <data key="d1">App</data>
+    </node>
+    <edge source="Year:2015" target="App:Messenger">
+      <data key="d2">794.607</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="Event:Messaging and communication adoption">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2015" target="App:WhatsApp">
+      <data key="d2">765.286</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="App:Facebook">
+      <data key="d2">728.496</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="Event:Social platform adoption">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2015" target="App:Instagram">
+      <data key="d2">366.038</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="App:UC浏览器-头条抢先看">
+      <data key="d2">246.045</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="Event:nan">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2015" target="App:Clean Master for x86 CPU">
+      <data key="d2">226.738</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="App:Subway Surfers">
+      <data key="d2">202.895</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="Event:Mobile gaming trend">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2015" target="App:360手机卫士-手机电话短信防骚扰软件">
+      <data key="d2">188.072</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="App:Skype">
+      <data key="d2">187.267</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2015" target="App:Snapchat">
+      <data key="d2">173.273</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Category:Communication / Messaging">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Messenger" target="Publisher:Meta">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2016">
+      <data key="d2">743.027</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2017">
+      <data key="d2">768.365</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2018">
+      <data key="d2">782.31</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2019">
+      <data key="d2">701.956</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2020">
+      <data key="d2">484.439</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2021">
+      <data key="d2">343.412</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2022">
+      <data key="d2">287.151</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Messenger" target="Year:2024">
+      <data key="d2">265.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Communication / Messaging" target="Event:Messaging and communication adoption">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Communication / Messaging" target="App:WhatsApp">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Communication / Messaging" target="App:Skype">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Communication / Messaging" target="App:Telegram">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Communication / Messaging" target="Event:Post-pandemic remote work and messaging">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Publisher:Meta" target="App:WhatsApp">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Meta" target="App:Facebook">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Meta" target="App:Instagram">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Meta" target="App:WhatsApp Business">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Meta" target="App:Threads">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Meta" target="App:WhatsApp Buiness">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2016">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2017">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2018">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2019">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2020">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2021">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2022">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2023">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Category:Business / Communication">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2024">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Messaging and communication adoption" target="Year:2025">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2016">
+      <data key="d2">848.804</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2017">
+      <data key="d2">907.178</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2018">
+      <data key="d2">846.402</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2019">
+      <data key="d2">765.649</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2020">
+      <data key="d2">686.428</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2021">
+      <data key="d2">470.598</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2022">
+      <data key="d2">398.91</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2023">
+      <data key="d2">475.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2024">
+      <data key="d2">527.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:WhatsApp" target="Year:2025">
+      <data key="d2">405.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Category:Social Media">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2016">
+      <data key="d2">795.652</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2017">
+      <data key="d2">708.808</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2018">
+      <data key="d2">676.243</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2019">
+      <data key="d2">672.535</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2020">
+      <data key="d2">676.11</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2021">
+      <data key="d2">565.29</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2022">
+      <data key="d2">544.136</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2023">
+      <data key="d2">553.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2024">
+      <data key="d2">571.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Facebook" target="Year:2025">
+      <data key="d2">431.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Social Media" target="Event:Social platform adoption">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Social Media" target="App:Instagram">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Social Media" target="App:Snapchat">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Social Media" target="Event:Short-video competition and e-commerce growth">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Social Media" target="App:Threads">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Social Media" target="Event:AI adoption / new social platforms / low-cost e-commerce">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2016">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2017">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2018">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2019">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2020">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2021">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Category:Social Media / Short Video">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2022">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2023">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2024">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Social platform adoption" target="Year:2025">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2016">
+      <data key="d2">389.528</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2017">
+      <data key="d2">464.67</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2018">
+      <data key="d2">427.454</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2019">
+      <data key="d2">431.102</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2020">
+      <data key="d2">570.51</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2021">
+      <data key="d2">627.988</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2022">
+      <data key="d2">631.047</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2023">
+      <data key="d2">696.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2024">
+      <data key="d2">759.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Instagram" target="Year:2025">
+      <data key="d2">521.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:UC浏览器-头条抢先看" target="Category:Tools / Browser">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:UC浏览器-头条抢先看" target="Publisher:Alibaba / UCWeb">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:UC浏览器-头条抢先看" target="Year:2016">
+      <data key="d2">236.371</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:UC浏览器-头条抢先看" target="Year:2017">
+      <data key="d2">260.552</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:UC浏览器-头条抢先看" target="Year:2018">
+      <data key="d2">293.243</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Tools / Browser" target="Event:nan">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Tools / Utility">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Tools / Security">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2016">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Tools / File Sharing">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2017">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Entertainment / Video">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Travel / Mobility">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2018">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2019">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2022">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Entertainment / Music">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2023">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2024">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Category:Video Editing / Creator Tools">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Event:nan" target="Year:2025">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="App:Clean Master for x86 CPU" target="Category:Tools / Utility">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Clean Master for x86 CPU" target="Publisher:Cheetah Mobile">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Cheetah Mobile" target="App:Piano Tiles 2™ - Piano Game">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Subway Surfers" target="Category:Game">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Subway Surfers" target="Publisher:SYBO / Kiloo">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Subway Surfers" target="Year:2017">
+      <data key="d2">196.101</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Subway Surfers" target="Year:2022">
+      <data key="d2">251.065</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Game" target="Event:Mobile gaming trend">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Game" target="App:Pokémon GO">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="Event:AR/location-based gaming breakout">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Game" target="App:Piano Tiles 2™ - Piano Game">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:slither.io">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:Helix Jump">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:PUBG MOBILE">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:Garena Free Fire: Booyah Day">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:Among Us">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Game" target="Event:Short-video/content creation and casual gaming">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Game" target="App:Block Blast">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:Roblox">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Game" target="App:Free Fire">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Event:Mobile gaming trend" target="Year:2016">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Mobile gaming trend" target="Year:2017">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Mobile gaming trend" target="Year:2018">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Mobile gaming trend" target="Year:2019">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:Mobile gaming trend" target="Year:2025">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="App:360手机卫士-手机电话短信防骚扰软件" target="Category:Tools / Security">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:360手机卫士-手机电话短信防骚扰软件" target="Publisher:Qihoo 360">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Skype" target="Publisher:Microsoft">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Snapchat" target="Publisher:Snap Inc.">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2016">
+      <data key="d2">296.503</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2017">
+      <data key="d2">266.603</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2018">
+      <data key="d2">210.608</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2019">
+      <data key="d2">272.357</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2020">
+      <data key="d2">338.968</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2021">
+      <data key="d2">370.55</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2022">
+      <data key="d2">372.871</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2023">
+      <data key="d2">343.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2024">
+      <data key="d2">302.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Snapchat" target="Year:2025">
+      <data key="d2">275.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2016" target="App:Pokémon GO">
+      <data key="d2">254.44</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2016" target="Event:AR/location-based gaming breakout">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2016" target="App:SHAREit">
+      <data key="d2">215.145</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2016" target="App:Piano Tiles 2™ - Piano Game">
+      <data key="d2">192.624</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2016" target="App:slither.io">
+      <data key="d2">178.8</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Pokémon GO" target="Publisher:Niantic / The Pokemon Company">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:SHAREit" target="Category:Tools / File Sharing">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:SHAREit" target="Publisher:Smart Media4U">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:SHAREit" target="Year:2017">
+      <data key="d2">277.547</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:SHAREit" target="Year:2018">
+      <data key="d2">276.347</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:SHAREit" target="Year:2019">
+      <data key="d2">313.754</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:slither.io" target="Publisher:Lowtech Studios">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Year:2017" target="App:YouTube">
+      <data key="d2">198.291</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2017" target="App:Uber">
+      <data key="d2">191.872</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:YouTube" target="Category:Entertainment / Video">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:YouTube" target="Publisher:Google">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Google" target="App:Google Meet">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Google" target="App:Google Gemini">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Uber" target="Category:Travel / Mobility">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Uber" target="Publisher:Uber">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Year:2018" target="App:TikTok">
+      <data key="d2">653.759</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2018" target="Event:Short-video rise">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2018" target="App:Helix Jump">
+      <data key="d2">307.803</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2018" target="App:PUBG MOBILE">
+      <data key="d2">261.595</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Category:Social Media / Short Video">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:TikTok" target="Publisher:ByteDance">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2019">
+      <data key="d2">703.735</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2020">
+      <data key="d2">984.48</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2021">
+      <data key="d2">784.141</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2022">
+      <data key="d2">743.959</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2023">
+      <data key="d2">654.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2024">
+      <data key="d2">773.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:TikTok" target="Year:2025">
+      <data key="d2">644.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Social Media / Short Video" target="Event:Short-video rise">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Social Media / Short Video" target="App:Likee">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Social Media / Short Video" target="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Social Media / Short Video" target="App:Moj">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Social Media / Short Video" target="Event:Short-video/content creation and casual gaming">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Social Media / Short Video" target="Event:Short-video competition and e-commerce growth">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Publisher:ByteDance" target="App:CapCut">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Event:Short-video rise" target="Year:2019">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="App:Helix Jump" target="Publisher:Voodoo">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:PUBG MOBILE" target="Publisher:Tencent / Krafton">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:PUBG MOBILE" target="Year:2019">
+      <data key="d2">264.788</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2019" target="App:Likee">
+      <data key="d2">313.772</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2019" target="App:Garena Free Fire: Booyah Day">
+      <data key="d2">272.773</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Likee" target="Publisher:BIGO / JOYY">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Garena Free Fire: Booyah Day" target="Publisher:Garena / Sea">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Publisher:Garena / Sea" target="App:Free Fire">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Year:2020" target="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2020" target="App:Zoom">
+      <data key="d2">700.239</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2020" target="App:Among Us">
+      <data key="d2">418.939</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2020" target="App:Google Meet">
+      <data key="d2">368.846</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2020" target="App:Telegram">
+      <data key="d2">326.312</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming" target="Category:Business / Communication">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="App:Zoom" target="Category:Business / Communication">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Zoom" target="Publisher:Zoom Video Communications">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Zoom" target="Year:2021">
+      <data key="d2">347.202</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Business / Communication" target="App:Google Meet">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Business / Communication" target="Event:Post-pandemic remote work and messaging">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Business / Communication" target="App:WhatsApp Business">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Business / Communication" target="App:WhatsApp Buiness">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Among Us" target="Publisher:Innersloth">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Google Meet" target="Year:2021">
+      <data key="d2">257.36</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Telegram" target="Publisher:Telegram FZ-LLC">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Telegram" target="Year:2021">
+      <data key="d2">436.107</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Telegram" target="Year:2022">
+      <data key="d2">333.883</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Telegram" target="Year:2023">
+      <data key="d2">355.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Telegram" target="Year:2024">
+      <data key="d2">409.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Telegram" target="Year:2025">
+      <data key="d2">297.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2021" target="Event:Post-pandemic remote work and messaging">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2021" target="App:Moj">
+      <data key="d2">330.315</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Moj" target="Publisher:ShareChat">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Year:2022" target="Event:Short-video/content creation and casual gaming">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2022" target="App:CapCut">
+      <data key="d2">276.758</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2022" target="App:Spotify">
+      <data key="d2">235.951</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Event:Short-video/content creation and casual gaming" target="Category:Video Editing / Creator Tools">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="App:CapCut" target="Category:Video Editing / Creator Tools">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:CapCut" target="Year:2023">
+      <data key="d2">389.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:CapCut" target="Year:2024">
+      <data key="d2">361.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:CapCut" target="Year:2025">
+      <data key="d2">334.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Video Editing / Creator Tools" target="Event:Short-video competition and e-commerce growth">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="App:Spotify" target="Category:Entertainment / Music">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Spotify" target="Publisher:Spotify AB">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Spotify" target="Year:2023">
+      <data key="d2">248.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Spotify" target="Year:2024">
+      <data key="d2">239.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2023" target="Event:Short-video competition and e-commerce growth">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2023" target="App:Temu">
+      <data key="d2">274.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2023" target="App:WhatsApp Business">
+      <data key="d2">267.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Event:Short-video competition and e-commerce growth" target="Category:Shopping / E-commerce">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="App:Temu" target="Category:Shopping / E-commerce">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Temu" target="Publisher:PDD Holdings">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Temu" target="Year:2024">
+      <data key="d2">438.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Temu" target="Year:2025">
+      <data key="d2">363.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:Shopping / E-commerce" target="Event:AI adoption / new social platforms / low-cost e-commerce">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:Shopping / E-commerce" target="App:Shein">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="Category:Shopping / E-commerce" target="Event:Mobile commerce growth">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="App:WhatsApp Business" target="Year:2025">
+      <data key="d2">247.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2024" target="Event:AI adoption / new social platforms / low-cost e-commerce">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2024" target="App:Threads">
+      <data key="d2">322.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2024" target="App:ChatGPT">
+      <data key="d2">278.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2024" target="App:WhatsApp Buiness">
+      <data key="d2">271.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2024" target="App:Shein">
+      <data key="d2">211.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2024" target="Event:Mobile commerce growth">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Event:AI adoption / new social platforms / low-cost e-commerce" target="Category:AI / Productivity">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="App:Threads" target="Year:2025">
+      <data key="d2">274.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:ChatGPT" target="Category:AI / Productivity">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:ChatGPT" target="Publisher:OpenAI">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:ChatGPT" target="Year:2025">
+      <data key="d2">770.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Category:AI / Productivity" target="Event:Generative AI mainstream adoption">
+      <data key="d4">1</data>
+      <data key="d3">category_related_event</data>
+    </edge>
+    <edge source="Category:AI / Productivity" target="App:Google Gemini">
+      <data key="d4">1</data>
+      <data key="d3">app_in_category</data>
+    </edge>
+    <edge source="App:Shein" target="Publisher:SHEIN Group">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="Event:Mobile commerce growth" target="Year:2025">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2025" target="Event:Generative AI mainstream adoption">
+      <data key="d4">1</data>
+      <data key="d3">year_related_event</data>
+    </edge>
+    <edge source="Year:2025" target="App:Google Gemini">
+      <data key="d2">354.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2025" target="App:Block Blast">
+      <data key="d2">303.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2025" target="App:Roblox">
+      <data key="d2">262.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="Year:2025" target="App:Free Fire">
+      <data key="d2">247.0</data>
+      <data key="d3">year_has_app</data>
+    </edge>
+    <edge source="App:Block Blast" target="Publisher:Hungry Studio">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+    <edge source="App:Roblox" target="Publisher:Roblox Corporation">
+      <data key="d4">1</data>
+      <data key="d3">app_has_publisher</data>
+    </edge>
+  </graph>
+</graphml>

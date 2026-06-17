@@ -1,0 +1,105 @@
+﻿node,community,label,node_type
+Year:2015,3,2015,Year
+App:Messenger,3,Messenger,App
+Category:Communication / Messaging,1,Communication / Messaging,Category
+Publisher:Meta,2,Meta,Publisher
+Event:Messaging and communication adoption,1,Messaging and communication adoption,Event
+App:WhatsApp,3,WhatsApp,App
+App:Facebook,3,Facebook,App
+Category:Social Media,2,Social Media,Category
+Event:Social platform adoption,1,Social platform adoption,Event
+App:Instagram,2,Instagram,App
+App:UC浏览器-头条抢先看,3,UC浏览器-头条抢先看,App
+Category:Tools / Browser,1,Tools / Browser,Category
+Publisher:Alibaba / UCWeb,3,Alibaba / UCWeb,Publisher
+Event:nan,1,nan,Event
+App:Clean Master for x86 CPU,3,Clean Master for x86 CPU,App
+Category:Tools / Utility,1,Tools / Utility,Category
+Publisher:Cheetah Mobile,3,Cheetah Mobile,Publisher
+App:Subway Surfers,3,Subway Surfers,App
+Category:Game,3,Game,Category
+Publisher:SYBO / Kiloo,3,SYBO / Kiloo,Publisher
+Event:Mobile gaming trend,3,Mobile gaming trend,Event
+App:360手机卫士-手机电话短信防骚扰软件,3,360手机卫士-手机电话短信防骚扰软件,App
+Category:Tools / Security,1,Tools / Security,Category
+Publisher:Qihoo 360,3,Qihoo 360,Publisher
+App:Skype,3,Skype,App
+Publisher:Microsoft,3,Microsoft,Publisher
+App:Snapchat,0,Snapchat,App
+Publisher:Snap Inc.,0,Snap Inc.,Publisher
+Year:2016,3,2016,Year
+App:Pokémon GO,3,Pokémon GO,App
+Publisher:Niantic / The Pokemon Company,3,Niantic / The Pokemon Company,Publisher
+Event:AR/location-based gaming breakout,3,AR/location-based gaming breakout,Event
+App:SHAREit,3,SHAREit,App
+Category:Tools / File Sharing,1,Tools / File Sharing,Category
+Publisher:Smart Media4U,3,Smart Media4U,Publisher
+App:Piano Tiles 2™ - Piano Game,3,Piano Tiles 2™ - Piano Game,App
+App:slither.io,3,slither.io,App
+Publisher:Lowtech Studios,3,Lowtech Studios,Publisher
+Year:2017,3,2017,Year
+App:YouTube,3,YouTube,App
+Category:Entertainment / Video,1,Entertainment / Video,Category
+Publisher:Google,0,Google,Publisher
+App:Uber,3,Uber,App
+Category:Travel / Mobility,1,Travel / Mobility,Category
+Publisher:Uber,3,Uber,Publisher
+Year:2018,3,2018,Year
+App:TikTok,0,TikTok,App
+Category:Social Media / Short Video,1,Social Media / Short Video,Category
+Publisher:ByteDance,2,ByteDance,Publisher
+Event:Short-video rise,1,Short-video rise,Event
+App:Helix Jump,3,Helix Jump,App
+Publisher:Voodoo,3,Voodoo,Publisher
+App:PUBG MOBILE,3,PUBG MOBILE,App
+Publisher:Tencent / Krafton,3,Tencent / Krafton,Publisher
+Year:2019,3,2019,Year
+App:Likee,3,Likee,App
+Publisher:BIGO / JOYY,3,BIGO / JOYY,Publisher
+App:Garena Free Fire: Booyah Day,3,Garena Free Fire: Booyah Day,App
+Publisher:Garena / Sea,3,Garena / Sea,Publisher
+Year:2020,0,2020,Year
+"Event:COVID-19 lockdowns: video meetings, entertainment, social gaming",1,"COVID-19 lockdowns: video meetings, entertainment, social gaming",Event
+App:Zoom,0,Zoom,App
+Category:Business / Communication,1,Business / Communication,Category
+Publisher:Zoom Video Communications,0,Zoom Video Communications,Publisher
+App:Among Us,0,Among Us,App
+Publisher:Innersloth,0,Innersloth,Publisher
+App:Google Meet,0,Google Meet,App
+App:Telegram,0,Telegram,App
+Publisher:Telegram FZ-LLC,0,Telegram FZ-LLC,Publisher
+Year:2021,0,2021,Year
+Event:Post-pandemic remote work and messaging,1,Post-pandemic remote work and messaging,Event
+App:Moj,0,Moj,App
+Publisher:ShareChat,0,ShareChat,Publisher
+Year:2022,0,2022,Year
+Event:Short-video/content creation and casual gaming,1,Short-video/content creation and casual gaming,Event
+App:CapCut,2,CapCut,App
+Category:Video Editing / Creator Tools,1,Video Editing / Creator Tools,Category
+App:Spotify,2,Spotify,App
+Category:Entertainment / Music,1,Entertainment / Music,Category
+Publisher:Spotify AB,2,Spotify AB,Publisher
+Year:2023,2,2023,Year
+Event:Short-video competition and e-commerce growth,1,Short-video competition and e-commerce growth,Event
+App:Temu,2,Temu,App
+Category:Shopping / E-commerce,2,Shopping / E-commerce,Category
+Publisher:PDD Holdings,2,PDD Holdings,Publisher
+App:WhatsApp Business,2,WhatsApp Business,App
+Year:2024,2,2024,Year
+Event:AI adoption / new social platforms / low-cost e-commerce,2,AI adoption / new social platforms / low-cost e-commerce,Event
+App:Threads,2,Threads,App
+App:ChatGPT,2,ChatGPT,App
+Category:AI / Productivity,2,AI / Productivity,Category
+Publisher:OpenAI,2,OpenAI,Publisher
+App:WhatsApp Buiness,2,WhatsApp Buiness,App
+App:Shein,2,Shein,App
+Publisher:SHEIN Group,2,SHEIN Group,Publisher
+Event:Mobile commerce growth,2,Mobile commerce growth,Event
+Year:2025,2,2025,Year
+Event:Generative AI mainstream adoption,2,Generative AI mainstream adoption,Event
+App:Google Gemini,2,Google Gemini,App
+App:Block Blast,2,Block Blast,App
+Publisher:Hungry Studio,2,Hungry Studio,Publisher
+App:Roblox,2,Roblox,App
+Publisher:Roblox Corporation,2,Roblox Corporation,Publisher
+App:Free Fire,2,Free Fire,App

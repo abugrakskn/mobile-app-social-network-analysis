@@ -1,0 +1,1913 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-17">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="1" title="edge_type" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="node_type" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Year:2015" label="2015">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="App:Messenger" label="Messenger">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Communication / Messaging" label="Communication / Messaging">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Meta" label="Meta">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Event:Messaging and communication adoption" label="Messaging and communication adoption">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:WhatsApp" label="WhatsApp">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:Facebook" label="Facebook">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Social Media" label="Social Media">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Event:Social platform adoption" label="Social platform adoption">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Instagram" label="Instagram">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:UC浏览器-头条抢先看" label="UC浏览器-头条抢先看">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Tools / Browser" label="Tools / Browser">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Alibaba / UCWeb" label="Alibaba / UCWeb">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Event:nan" label="nan">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Clean Master for x86 CPU" label="Clean Master for x86 CPU">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Tools / Utility" label="Tools / Utility">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Cheetah Mobile" label="Cheetah Mobile">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Subway Surfers" label="Subway Surfers">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Game" label="Game">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:SYBO / Kiloo" label="SYBO / Kiloo">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Event:Mobile gaming trend" label="Mobile gaming trend">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:360手机卫士-手机电话短信防骚扰软件" label="360手机卫士-手机电话短信防骚扰软件">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Tools / Security" label="Tools / Security">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Qihoo 360" label="Qihoo 360">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Skype" label="Skype">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Microsoft" label="Microsoft">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Snapchat" label="Snapchat">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Snap Inc." label="Snap Inc.">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2016" label="2016">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="App:Pokémon GO" label="Pokémon GO">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Niantic / The Pokemon Company" label="Niantic / The Pokemon Company">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Event:AR/location-based gaming breakout" label="AR/location-based gaming breakout">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:SHAREit" label="SHAREit">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Tools / File Sharing" label="Tools / File Sharing">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Smart Media4U" label="Smart Media4U">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Piano Tiles 2™ - Piano Game" label="Piano Tiles 2™ - Piano Game">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:slither.io" label="slither.io">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Lowtech Studios" label="Lowtech Studios">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2017" label="2017">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="App:YouTube" label="YouTube">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Entertainment / Video" label="Entertainment / Video">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Google" label="Google">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Uber" label="Uber">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Travel / Mobility" label="Travel / Mobility">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Uber" label="Uber">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2018" label="2018">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="App:TikTok" label="TikTok">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Social Media / Short Video" label="Social Media / Short Video">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:ByteDance" label="ByteDance">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Event:Short-video rise" label="Short-video rise">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Helix Jump" label="Helix Jump">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Voodoo" label="Voodoo">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:PUBG MOBILE" label="PUBG MOBILE">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Tencent / Krafton" label="Tencent / Krafton">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2019" label="2019">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="App:Likee" label="Likee">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:BIGO / JOYY" label="BIGO / JOYY">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Garena Free Fire: Booyah Day" label="Garena Free Fire: Booyah Day">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Garena / Sea" label="Garena / Sea">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2020" label="2020">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming" label="COVID-19 lockdowns: video meetings, entertainment, social gaming">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Zoom" label="Zoom">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Business / Communication" label="Business / Communication">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Zoom Video Communications" label="Zoom Video Communications">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Among Us" label="Among Us">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Innersloth" label="Innersloth">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Google Meet" label="Google Meet">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:Telegram" label="Telegram">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Telegram FZ-LLC" label="Telegram FZ-LLC">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2021" label="2021">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="Event:Post-pandemic remote work and messaging" label="Post-pandemic remote work and messaging">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Moj" label="Moj">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:ShareChat" label="ShareChat">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2022" label="2022">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="Event:Short-video/content creation and casual gaming" label="Short-video/content creation and casual gaming">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:CapCut" label="CapCut">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Video Editing / Creator Tools" label="Video Editing / Creator Tools">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="App:Spotify" label="Spotify">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Entertainment / Music" label="Entertainment / Music">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Spotify AB" label="Spotify AB">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Year:2023" label="2023">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="Event:Short-video competition and e-commerce growth" label="Short-video competition and e-commerce growth">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Temu" label="Temu">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:Shopping / E-commerce" label="Shopping / E-commerce">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:PDD Holdings" label="PDD Holdings">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:WhatsApp Business" label="WhatsApp Business">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Year:2024" label="2024">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="Event:AI adoption / new social platforms / low-cost e-commerce" label="AI adoption / new social platforms / low-cost e-commerce">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Threads" label="Threads">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:ChatGPT" label="ChatGPT">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Category:AI / Productivity" label="AI / Productivity">
+        <attvalues>
+          <attvalue for="0" value="Category" />
+        </attvalues>
+      </node>
+      <node id="Publisher:OpenAI" label="OpenAI">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:WhatsApp Buiness" label="WhatsApp Buiness">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:Shein" label="Shein">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:SHEIN Group" label="SHEIN Group">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="Event:Mobile commerce growth" label="Mobile commerce growth">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="Year:2025" label="2025">
+        <attvalues>
+          <attvalue for="0" value="Year" />
+        </attvalues>
+      </node>
+      <node id="Event:Generative AI mainstream adoption" label="Generative AI mainstream adoption">
+        <attvalues>
+          <attvalue for="0" value="Event" />
+        </attvalues>
+      </node>
+      <node id="App:Google Gemini" label="Google Gemini">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="App:Block Blast" label="Block Blast">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Hungry Studio" label="Hungry Studio">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Roblox" label="Roblox">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+      <node id="Publisher:Roblox Corporation" label="Roblox Corporation">
+        <attvalues>
+          <attvalue for="0" value="Publisher" />
+        </attvalues>
+      </node>
+      <node id="App:Free Fire" label="Free Fire">
+        <attvalues>
+          <attvalue for="0" value="App" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Year:2015" target="App:Messenger" id="0" weight="794.607">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="Event:Messaging and communication adoption" id="1" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:WhatsApp" id="2" weight="765.286">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:Facebook" id="3" weight="728.496">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="Event:Social platform adoption" id="4" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:Instagram" id="5" weight="366.038">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:UC浏览器-头条抢先看" id="6" weight="246.045">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="Event:nan" id="7" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:Clean Master for x86 CPU" id="8" weight="226.738">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:Subway Surfers" id="9" weight="202.895">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="Event:Mobile gaming trend" id="10" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:360手机卫士-手机电话短信防骚扰软件" id="11" weight="188.072">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:Skype" id="12" weight="187.267">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2015" target="App:Snapchat" id="13" weight="173.273">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Category:Communication / Messaging" id="14" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Publisher:Meta" id="15" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2016" id="16" weight="743.027">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2017" id="17" weight="768.365">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2018" id="18" weight="782.31">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2019" id="19" weight="701.956">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2020" id="20" weight="484.439">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2021" id="21" weight="343.412">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2022" id="22" weight="287.151">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Messenger" target="Year:2024" id="23" weight="265.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Communication / Messaging" target="Event:Messaging and communication adoption" id="24" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Communication / Messaging" target="App:WhatsApp" id="25" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Communication / Messaging" target="App:Skype" id="26" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Communication / Messaging" target="App:Telegram" id="27" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Communication / Messaging" target="Event:Post-pandemic remote work and messaging" id="28" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Meta" target="App:WhatsApp" id="29" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Meta" target="App:Facebook" id="30" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Meta" target="App:Instagram" id="31" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Meta" target="App:WhatsApp Business" id="32" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Meta" target="App:Threads" id="33" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Meta" target="App:WhatsApp Buiness" id="34" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2016" id="35" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2017" id="36" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2018" id="37" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2019" id="38" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2020" id="39" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2021" id="40" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2022" id="41" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2023" id="42" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Category:Business / Communication" id="43" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2024" id="44" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Messaging and communication adoption" target="Year:2025" id="45" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2016" id="46" weight="848.804">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2017" id="47" weight="907.178">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2018" id="48" weight="846.402">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2019" id="49" weight="765.649">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2020" id="50" weight="686.428">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2021" id="51" weight="470.598">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2022" id="52" weight="398.91">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2023" id="53" weight="475.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2024" id="54" weight="527.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp" target="Year:2025" id="55" weight="405.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Category:Social Media" id="56" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2016" id="57" weight="795.652">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2017" id="58" weight="708.808">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2018" id="59" weight="676.243">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2019" id="60" weight="672.535">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2020" id="61" weight="676.11">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2021" id="62" weight="565.29">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2022" id="63" weight="544.136">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2023" id="64" weight="553.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2024" id="65" weight="571.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Facebook" target="Year:2025" id="66" weight="431.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media" target="Event:Social platform adoption" id="67" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media" target="App:Instagram" id="68" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media" target="App:Snapchat" id="69" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media" target="Event:Short-video competition and e-commerce growth" id="70" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media" target="App:Threads" id="71" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media" target="Event:AI adoption / new social platforms / low-cost e-commerce" id="72" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2016" id="73" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2017" id="74" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2018" id="75" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2019" id="76" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2020" id="77" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2021" id="78" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Category:Social Media / Short Video" id="79" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2022" id="80" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2023" id="81" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2024" id="82" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Social platform adoption" target="Year:2025" id="83" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2016" id="84" weight="389.528">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2017" id="85" weight="464.67">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2018" id="86" weight="427.454">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2019" id="87" weight="431.102">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2020" id="88" weight="570.51">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2021" id="89" weight="627.988">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2022" id="90" weight="631.047">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2023" id="91" weight="696.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2024" id="92" weight="759.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Instagram" target="Year:2025" id="93" weight="521.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:UC浏览器-头条抢先看" target="Category:Tools / Browser" id="94" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:UC浏览器-头条抢先看" target="Publisher:Alibaba / UCWeb" id="95" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:UC浏览器-头条抢先看" target="Year:2016" id="96" weight="236.371">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:UC浏览器-头条抢先看" target="Year:2017" id="97" weight="260.552">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:UC浏览器-头条抢先看" target="Year:2018" id="98" weight="293.243">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Tools / Browser" target="Event:nan" id="99" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Tools / Utility" id="100" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Tools / Security" id="101" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2016" id="102" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Tools / File Sharing" id="103" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2017" id="104" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Entertainment / Video" id="105" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Travel / Mobility" id="106" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2018" id="107" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2019" id="108" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2022" id="109" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Entertainment / Music" id="110" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2023" id="111" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2024" id="112" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Category:Video Editing / Creator Tools" id="113" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:nan" target="Year:2025" id="114" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Clean Master for x86 CPU" target="Category:Tools / Utility" id="115" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Clean Master for x86 CPU" target="Publisher:Cheetah Mobile" id="116" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Cheetah Mobile" target="App:Piano Tiles 2™ - Piano Game" id="117" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Subway Surfers" target="Category:Game" id="118" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Subway Surfers" target="Publisher:SYBO / Kiloo" id="119" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Subway Surfers" target="Year:2017" id="120" weight="196.101">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Subway Surfers" target="Year:2022" id="121" weight="251.065">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="Event:Mobile gaming trend" id="122" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Pokémon GO" id="123" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="Event:AR/location-based gaming breakout" id="124" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Piano Tiles 2™ - Piano Game" id="125" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:slither.io" id="126" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Helix Jump" id="127" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:PUBG MOBILE" id="128" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Garena Free Fire: Booyah Day" id="129" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Among Us" id="130" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming" id="131" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="Event:Short-video/content creation and casual gaming" id="132" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Block Blast" id="133" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Roblox" id="134" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Game" target="App:Free Fire" id="135" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Mobile gaming trend" target="Year:2016" id="136" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Mobile gaming trend" target="Year:2017" id="137" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Mobile gaming trend" target="Year:2018" id="138" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Mobile gaming trend" target="Year:2019" id="139" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Mobile gaming trend" target="Year:2025" id="140" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:360手机卫士-手机电话短信防骚扰软件" target="Category:Tools / Security" id="141" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:360手机卫士-手机电话短信防骚扰软件" target="Publisher:Qihoo 360" id="142" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Skype" target="Publisher:Microsoft" id="143" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Publisher:Snap Inc." id="144" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2016" id="145" weight="296.503">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2017" id="146" weight="266.603">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2018" id="147" weight="210.608">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2019" id="148" weight="272.357">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2020" id="149" weight="338.968">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2021" id="150" weight="370.55">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2022" id="151" weight="372.871">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2023" id="152" weight="343.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2024" id="153" weight="302.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Snapchat" target="Year:2025" id="154" weight="275.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2016" target="App:Pokémon GO" id="155" weight="254.44">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2016" target="Event:AR/location-based gaming breakout" id="156" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2016" target="App:SHAREit" id="157" weight="215.145">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2016" target="App:Piano Tiles 2™ - Piano Game" id="158" weight="192.624">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2016" target="App:slither.io" id="159" weight="178.8">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Pokémon GO" target="Publisher:Niantic / The Pokemon Company" id="160" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:SHAREit" target="Category:Tools / File Sharing" id="161" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:SHAREit" target="Publisher:Smart Media4U" id="162" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:SHAREit" target="Year:2017" id="163" weight="277.547">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:SHAREit" target="Year:2018" id="164" weight="276.347">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:SHAREit" target="Year:2019" id="165" weight="313.754">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:slither.io" target="Publisher:Lowtech Studios" id="166" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2017" target="App:YouTube" id="167" weight="198.291">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2017" target="App:Uber" id="168" weight="191.872">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:YouTube" target="Category:Entertainment / Video" id="169" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:YouTube" target="Publisher:Google" id="170" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Google" target="App:Google Meet" id="171" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Google" target="App:Google Gemini" id="172" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Uber" target="Category:Travel / Mobility" id="173" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Uber" target="Publisher:Uber" id="174" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2018" target="App:TikTok" id="175" weight="653.759">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2018" target="Event:Short-video rise" id="176" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2018" target="App:Helix Jump" id="177" weight="307.803">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2018" target="App:PUBG MOBILE" id="178" weight="261.595">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Category:Social Media / Short Video" id="179" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Publisher:ByteDance" id="180" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2019" id="181" weight="703.735">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2020" id="182" weight="984.48">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2021" id="183" weight="784.141">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2022" id="184" weight="743.959">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2023" id="185" weight="654.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2024" id="186" weight="773.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:TikTok" target="Year:2025" id="187" weight="644.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media / Short Video" target="Event:Short-video rise" id="188" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media / Short Video" target="App:Likee" id="189" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media / Short Video" target="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming" id="190" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media / Short Video" target="App:Moj" id="191" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media / Short Video" target="Event:Short-video/content creation and casual gaming" id="192" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Social Media / Short Video" target="Event:Short-video competition and e-commerce growth" id="193" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:ByteDance" target="App:CapCut" id="194" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Short-video rise" target="Year:2019" id="195" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Helix Jump" target="Publisher:Voodoo" id="196" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:PUBG MOBILE" target="Publisher:Tencent / Krafton" id="197" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:PUBG MOBILE" target="Year:2019" id="198" weight="264.788">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2019" target="App:Likee" id="199" weight="313.772">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2019" target="App:Garena Free Fire: Booyah Day" id="200" weight="272.773">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Likee" target="Publisher:BIGO / JOYY" id="201" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Garena Free Fire: Booyah Day" target="Publisher:Garena / Sea" id="202" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Publisher:Garena / Sea" target="App:Free Fire" id="203" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2020" target="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming" id="204" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2020" target="App:Zoom" id="205" weight="700.239">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2020" target="App:Among Us" id="206" weight="418.939">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2020" target="App:Google Meet" id="207" weight="368.846">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2020" target="App:Telegram" id="208" weight="326.312">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Event:COVID-19 lockdowns: video meetings, entertainment, social gaming" target="Category:Business / Communication" id="209" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Zoom" target="Category:Business / Communication" id="210" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Zoom" target="Publisher:Zoom Video Communications" id="211" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Zoom" target="Year:2021" id="212" weight="347.202">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Business / Communication" target="App:Google Meet" id="213" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Business / Communication" target="Event:Post-pandemic remote work and messaging" id="214" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Business / Communication" target="App:WhatsApp Business" id="215" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Business / Communication" target="App:WhatsApp Buiness" id="216" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Among Us" target="Publisher:Innersloth" id="217" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Google Meet" target="Year:2021" id="218" weight="257.36">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Telegram" target="Publisher:Telegram FZ-LLC" id="219" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Telegram" target="Year:2021" id="220" weight="436.107">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Telegram" target="Year:2022" id="221" weight="333.883">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Telegram" target="Year:2023" id="222" weight="355.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Telegram" target="Year:2024" id="223" weight="409.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Telegram" target="Year:2025" id="224" weight="297.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2021" target="Event:Post-pandemic remote work and messaging" id="225" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2021" target="App:Moj" id="226" weight="330.315">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Moj" target="Publisher:ShareChat" id="227" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2022" target="Event:Short-video/content creation and casual gaming" id="228" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2022" target="App:CapCut" id="229" weight="276.758">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2022" target="App:Spotify" id="230" weight="235.951">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Short-video/content creation and casual gaming" target="Category:Video Editing / Creator Tools" id="231" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:CapCut" target="Category:Video Editing / Creator Tools" id="232" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:CapCut" target="Year:2023" id="233" weight="389.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:CapCut" target="Year:2024" id="234" weight="361.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:CapCut" target="Year:2025" id="235" weight="334.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Video Editing / Creator Tools" target="Event:Short-video competition and e-commerce growth" id="236" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Spotify" target="Category:Entertainment / Music" id="237" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Spotify" target="Publisher:Spotify AB" id="238" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Spotify" target="Year:2023" id="239" weight="248.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Spotify" target="Year:2024" id="240" weight="239.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2023" target="Event:Short-video competition and e-commerce growth" id="241" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2023" target="App:Temu" id="242" weight="274.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2023" target="App:WhatsApp Business" id="243" weight="267.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Short-video competition and e-commerce growth" target="Category:Shopping / E-commerce" id="244" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Temu" target="Category:Shopping / E-commerce" id="245" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Temu" target="Publisher:PDD Holdings" id="246" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Temu" target="Year:2024" id="247" weight="438.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Temu" target="Year:2025" id="248" weight="363.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Shopping / E-commerce" target="Event:AI adoption / new social platforms / low-cost e-commerce" id="249" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Shopping / E-commerce" target="App:Shein" id="250" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="Category:Shopping / E-commerce" target="Event:Mobile commerce growth" id="251" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:WhatsApp Business" target="Year:2025" id="252" weight="247.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2024" target="Event:AI adoption / new social platforms / low-cost e-commerce" id="253" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2024" target="App:Threads" id="254" weight="322.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2024" target="App:ChatGPT" id="255" weight="278.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2024" target="App:WhatsApp Buiness" id="256" weight="271.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2024" target="App:Shein" id="257" weight="211.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2024" target="Event:Mobile commerce growth" id="258" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Event:AI adoption / new social platforms / low-cost e-commerce" target="Category:AI / Productivity" id="259" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="App:Threads" target="Year:2025" id="260" weight="274.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:ChatGPT" target="Category:AI / Productivity" id="261" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:ChatGPT" target="Publisher:OpenAI" id="262" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:ChatGPT" target="Year:2025" id="263" weight="770.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Category:AI / Productivity" target="Event:Generative AI mainstream adoption" id="264" weight="1">
+        <attvalues>
+          <attvalue for="1" value="category_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Category:AI / Productivity" target="App:Google Gemini" id="265" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_in_category" />
+        </attvalues>
+      </edge>
+      <edge source="App:Shein" target="Publisher:SHEIN Group" id="266" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="Event:Mobile commerce growth" target="Year:2025" id="267" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2025" target="Event:Generative AI mainstream adoption" id="268" weight="1">
+        <attvalues>
+          <attvalue for="1" value="year_related_event" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2025" target="App:Google Gemini" id="269" weight="354.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2025" target="App:Block Blast" id="270" weight="303.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2025" target="App:Roblox" id="271" weight="262.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="Year:2025" target="App:Free Fire" id="272" weight="247.0">
+        <attvalues>
+          <attvalue for="1" value="year_has_app" />
+        </attvalues>
+      </edge>
+      <edge source="App:Block Blast" target="Publisher:Hungry Studio" id="273" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+      <edge source="App:Roblox" target="Publisher:Roblox Corporation" id="274" weight="1">
+        <attvalues>
+          <attvalue for="1" value="app_has_publisher" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
